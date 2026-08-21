@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#160d0a">
+<title>Amr & Shaima — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="loader-ring"></div><p>Our special day</p></div>
+<div class="gold-dust" aria-hidden="true"></div>
+<div class="hearts" aria-hidden="true"></div>
+
+<section class="hero" id="hero">
+  <div class="intro">
+    <p class="small-caps">A WEDDING CELEBRATION</p>
+    <h1>Amr <span>&amp;</span> Shaima</h1>
+    <p class="date-line">29 · 08 · 2026</p>
+    <p class="instruction">Tap the envelope to open our invitation</p>
+  </div>
+
+  <div class="envelope-scene" id="envelopeScene">
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="letter" id="letter">
+        <div class="letter-inner">
+          <p class="eyebrow">WEDDING INVITATION</p>
+          <h2>Amr <i>&amp;</i> Shaima</h2>
+          <div class="rings"><b></b><b></b></div>
+          <div class="rule"><span>✦</span></div>
+          <h3>Castle Wedding Hall,<br>Banha</h3>
+          <div class="when"><span><strong>DATE</strong>29 / 8 / 2026</span><span><strong>TIME</strong>9:00 PM</span></div>
+          <p class="quote">Your presence honors us.<br>Your presence completes the joy.</p>
+          <p class="general">General Invitation</p>
+          <div class="wax-mini">A&amp;S</div>
+        </div>
+      </div>
+      <div class="envelope-front"></div>
+      <div class="flap"></div>
+      <button class="seal" id="seal" aria-label="Open invitation"><span>A&amp;S</span></button>
+    </div>
+  </div>
+</section>
+
+<main id="content" class="content hidden">
+  <section class="section intro-card">
+    <p class="small-caps">WITH LOVE &amp; JOY</p>
+    <h2>We are getting married</h2>
+    <p>We would be honored to celebrate this beautiful beginning with you.</p>
+  </section>
+
+  <section class="section details-grid">
+    <article class="glass-card"><div class="card-icon">♛</div><p class="small-caps">THE VENUE</p><h3>Castle Wedding Hall</h3><p>Banha</p></article>
+    <article class="glass-card"><div class="card-icon">♡</div><p class="small-caps">THE DATE</p><h3>Saturday</h3><p>29 August 2026 · 9:00 PM</p></article>
+  </section>
+
+  <section class="section map-section">
+    <div class="section-title"><p class="small-caps">FIND US</p><h2>Come celebrate with us</h2></div>
+    <div class="map-card">
+      <div class="map-art">
+        <div class="map-grid"></div><div class="road r1"></div><div class="road r2"></div><div class="road r3"></div>
+        <div class="pin"><span></span></div><div class="map-label">Castle Wedding Hall<br><small>Banha</small></div>
+      </div>
+      <a class="gold-btn" href="https://maps.app.goo.gl/AFwMgpCTa9E2DKo77?g_st=ic" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+    </div>
+  </section>
+
+  <section class="section rsvp-section">
+    <div class="rsvp-card">
+      <p class="small-caps">YOUR PRESENCE MATTERS</p>
+      <h2>Will you join us?</h2>
+      <p>Let us know your answer.</p>
+      <div class="rsvp-actions">
+        <button class="gold-btn" data-rsvp="yes">♡ I’ll be there</button>
+        <button class="dark-btn" data-rsvp="no">I’m sorry, I can’t</button>
+      </div>
+      <p id="rsvpResult" class="rsvp-result"></p>
+    </div>
+  </section>
+
+  <footer><div class="footer-ornament">❧ ✦ ❧</div><p>Amr &amp; Shaima · 2026</p></footer>
+</main>
+
+<div class="music"><button id="musicBtn" title="Music">♫</button><span id="musicText">Music</span></div>
+<div class="modal" id="rsvpModal"><div class="modal-box"><button class="close" id="closeModal">×</button><div class="mini">♡</div><h2 id="modalTitle">Thank you!</h2><p id="modalText"></p><button class="gold-btn" id="modalOk">Done</button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
